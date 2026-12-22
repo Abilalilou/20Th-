@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080708">
+    <title>Pour Lys 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Lys flottants -->
+    <div id="floatingLilies" aria-hidden="true"></div>
+
+    <main id="site">
+
+        <!-- PAGE 1 — ACCUEIL -->
+        <section class="page hero active-page" id="page-home">
+            <div class="flower" aria-hidden="true">✿</div>
+
+            <p class="small-text">Une petite surprise pour toi...</p>
+            <h1>LYS</h1>
+            <p class="subtitle">mon plus joli hasard.</p>
+
+            <button class="page-button" type="button" data-next="page-story">
+                Entre dans notre histoire
+            </button>
+        </section>
+
+        <!-- PAGE 2 — NOTRE HISTOIRE -->
+        <section class="page story" id="page-story">
+            <p class="section-number">01</p>
+            <h2>Notre histoire</h2>
+            <p class="description">Ces chapitres de nous.</p>
+
+            <div class="timeline">
+                <div class="timeline-item clickable-card"
+                     data-next="page-us"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Découvrir nos trois mois">
+                    <span>3 MOIS</span>
+                    <h3>Quelques mois de nous</h3>
+                    <p>
+                        Trois mois de souvenirs, de sourires
+                        et de petits moments qui comptent.
+                    </p>
+                    <div class="card-action">▶ Découvrir</div>
+                </div>
+
+                <div class="timeline-item clickable-card"
+                     data-next="page-birthday"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Découvrir ton jour">
+                    <span>23 DÉCEMBRE</span>
+                    <h3>Ton jour</h3>
+                    <p>Aujourd'hui, c'est toi que l'on célèbre.</p>
+                    <div class="card-action">♡ Découvrir</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3 — QUELQUES MOIS DE NOUS -->
+        <section class="page special-page" id="page-us">
+            <p class="section-number">02</p>
+            <h2>Quelques mois de nous</h2>
+            <p class="page-date">3 MOIS</p>
+
+            <div class="video-container">
+                <video controls playsinline preload="metadata">
+                    <source src="videos/nous.mp4" type="video/mp4">
+                    Ton navigateur ne peut pas lire cette vidéo.
+                </video>
+            </div>
+
+            <p class="page-text">
+                Trois mois seulement sur le calendrier,
+                mais tellement de petits moments qui ont
+                déjà leur place dans mon cœur.
+            </p>
+
+            <button class="page-button" type="button" data-next="page-birthday">
+                Continue
+            </button>
+        </section>
+
+        <!-- PAGE 4 — TON JOUR -->
+        <section class="page birthday-page" id="page-birthday">
+            <p class="section-number">03</p>
+            <h2>Ton jour</h2>
+            <p class="page-date">23 DÉCEMBRE</p>
+
+            <div class="birthday-photos">
+                <div class="birthday-photo">
+                    <img src="images/photo1a.jpg" alt="Lys bébé" loading="lazy">
+                </div>
+
+                <div class="birthday-photo">
+                    <img src="images/photo2.jpg" alt="Nous deux" loading="lazy">
+                </div>
+
+                <div class="birthday-photo">
+                    <img src="images/photo3.jpg" alt="Un autre souvenir" loading="lazy">
+                </div>
+            </div>
+
+            <p class="page-text">
+                Aujourd'hui, c'est toi que l'on célèbre.
+                La petite Lys d'hier, la Lys que j'aime aujourd'hui,
+                et la personne magnifique que tu deviendras encore demain.
+            </p>
+
+            <button class="page-button" type="button" data-next="page-music">
+                Continue notre histoire
+            </button>
+        </section>
+
+        <!-- PAGE 5 — MUSIQUE -->
+        <section class="page music" id="page-music">
+            <p class="section-number">04</p>
+            <h2>Notre musique</h2>
+            <p>Werenoi-jalouse</p>
+
+            <button id="musicButton" type="button" aria-controls="musicPlayer">
+                ▶ Écouter
+            </button>
+
+            <audio id="musicPlayer" preload="metadata">
+                <source src="music/jalouse.mp3" type="audio/mpeg">
+                Ton navigateur ne peut pas lire cet audio.
+            </audio>
+
+            <button class="page-button secondary-button"
+                    type="button"
+                    data-next="page-letter">
+                J'ai encore quelque chose pour toi
+            </button>
+        </section>
+
+        <!-- PAGE 6 — LETTRE -->
+        <section class="page letter" id="page-letter">
+            <p class="section-number">05</p>
+            <h2>Pour toi, Lys</h2>
+
+            <div class="envelope" id="envelope" role="button" tabindex="0"
+                 aria-label="Ouvrir la lettre">
+                <div class="envelope-front">
+                    💌
+                    <p>Ouvre-moi</p>
+                </div>
+            </div>
+
+            <div class="letter-content" id="letterContent">
+                <p>Lys,</p>
+
+                <p>
+                    Je ne savais pas vraiment comment te souhaiter ton anniversaire.
+                    Je voulais faire quelque chose de simple, quelque chose qui te
+                    ressemble, mais surtout quelque chose que tu pourrais garder
+                    comme un petit souvenir de nous.
+                </p>
+
+                <p>Alors j'ai créé cet endroit rien que pour toi.</p>
+
+                <p>
+                    Quand je repense au premier jour, je trouve assez fou de me dire
+                    qu'à ce moment-là, je ne savais pas encore tout ce que ces
+                    quelques mois allaient représenter pour moi.
+                </p>
+
+                <p>
+                    Trois mois, ça peut sembler court sur un calendrier.
+                    Pourtant, en trois mois, tu as réussi à devenir une personne
+                    qui compte énormément pour moi.
+                </p>
+
+                <p>
+                    J'aime nos moments, nos discussions, nos petits délires,
+                    les choses que nous sommes les seules à comprendre et même
+                    ces instants tout simples qui ne semblent peut-être pas
+                    importants sur le moment, mais que je garde quelque part
+                    dans ma tête.
+                </p>
+
+                <p>
+                    Je ne veux pas te promettre une histoire parfaite.
+                    Je préfère te promettre quelque chose de plus sincère :
+                    continuer à créer avec toi des souvenirs qui nous ressemblent.
+                </p>
+
+                <p>
+                    Aujourd'hui, ce n'est pas seulement ton anniversaire.
+                    C'est aussi une occasion pour moi de te rappeler à quel point
+                    je suis heureuse que nos chemins se soient croisés.
+                </p>
+
+                <p>
+                    J'espère que cette nouvelle année de ta vie t'apportera
+                    beaucoup de bonheur, de belles surprises, de réussite,
+                    de paix et surtout énormément de raisons de sourire.
+                </p>
+
+                <p>
+                    Et si je peux avoir une petite place dans certains de ces
+                    sourires, alors je serai déjà très heureuse.
+                </p>
+
+                <p>
+                    Profite de cette journée, parce qu'aujourd'hui,
+                    c'est toi la personne la plus importante...
+                </p>
+
+                <p>Abby ❤️</p>
+            </div>
+
+            <button class="page-button" id="letterContinue" type="button">
+                Termine cette petite histoire ❤️
+            </button>
+        </section>
+
+        <!-- PAGE 7 — DERNIÈRE PAGE -->
+        <section class="page final-page" id="page-final">
+            <div class="final-glow" aria-hidden="true"></div>
+
+            <p class="section-number">06</p>
+            <p class="final-intro">
+                Et avant de te laisser profiter de ta journée...
+            </p>
+
+            <div class="final-photo-container">
+                <img src="images/photo1.jpg"
+                     alt="Lys"
+                     class="final-photo"
+                     loading="lazy">
+            </div>
+
+            <h2 class="final-title">Joyeux anniversaire, Lys ❤️</h2>
+            <p class="final-message">J'espère que tes cadeaux te plairont.</p>
+            <div class="final-flower" aria-hidden="true">✿</div>
+
+            <p class="final-signature">
+                Avec tout mon amour,<br>
+                Abby ❤️
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
